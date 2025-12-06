@@ -1,0 +1,11 @@
+echo "# site-fs34" >> README.md
+git init
+git add README.md
+git commit -m "site-fs34"
+git branch -M main
+git remote add origin https://github.com/MauroJoseViana/site-fs34.git
+git push -u origin main
+-------------------------------------------------
+git add . 
+git commit -m "comentario"
+git push -u origin  main
